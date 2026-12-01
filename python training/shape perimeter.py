@@ -1,0 +1,15 @@
+a=int(input())
+l=int(input())
+w=int(input())
+r=int(input())
+base=int(input())
+s1=int(input())
+s2=int(input())
+x=4*a
+print(x)
+y=2*(l+w)
+print(y)
+c=2*3.14*r
+print(f"{c:.2f}")
+d=s1+base+s2
+print(f"{d:.0f}")

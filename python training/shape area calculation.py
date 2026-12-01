@@ -1,0 +1,14 @@
+a=int(input())
+l=int(input())
+b=int(input())
+r=int(input())
+base=int(input())
+height=int(input())
+x=a*a
+print(f"Area of Square={x}")
+y=l*b
+print(f"Area of Rectangle={y}")
+c=3.14*r**2
+print(f"Area of Circle={c:.2f}")
+d=(1/2)*base*height
+print(f"Area of Triangle={d:.0f}")

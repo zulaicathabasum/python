@@ -1,0 +1,5 @@
+first_pdt=int(input())
+second_pdt=int(input())
+print("total:",first_pdt+second_pdt)
+print(max(first_pdt,second_pdt))
+print(min(first_pdt,second_pdt))
